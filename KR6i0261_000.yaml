@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0261/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說伅真陀羅所問如來三昧經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T15/T15n0624.xml
+    old_id: T15n0624
+hash: sha256:b4d16ecfe0d0732780d582f88e089a70f9cff4b5a7fef9011b34e0e0a7ae972f

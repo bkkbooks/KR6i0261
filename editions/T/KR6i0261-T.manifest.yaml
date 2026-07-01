@@ -1,0 +1,68 @@
+canonical_identifier: bkk:krp/KR6i0261/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0261/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說伅真陀羅所問如來三昧經
+  identifiers:
+    krp: KR6i0261
+    cbeta: T15n0624
+    cbeta_old_id: T15n0624
+    authorityid: CA0003276
+    json_key: T0624
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T15/T15n0624.xml
+    old_id: T15n0624
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0261_000-T.yaml, hash: 'sha256:b4d16ecfe0d0732780d582f88e089a70f9cff4b5a7fef9011b34e0e0a7ae972f'}
+  - {seq: 1, filename: KR6i0261_001-T.yaml, hash: 'sha256:d05763043f744513aef6e540e0975470c6b49f160dfa8d16a2998435f024b423'}
+  - {seq: 2, filename: KR6i0261_002-T.yaml, hash: 'sha256:1181a0c52a5383f1d1f57b213334624127ed50c5c0fdb88913ab4425540fa94a'}
+  - {seq: 3, filename: KR6i0261_003-T.yaml, hash: 'sha256:c6a032d3f565b006d5740939d296edf8851783559c04f90ef5adf51324001745'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0261_000-T.markers.yaml, hash: 'sha256:51ac533cafe2848094e5296c11bf8552485c5fc14b3f7985389b2080801d2dd9'}
+  - {seq: 1, role: markers, filename: assets/KR6i0261_001-T.markers.yaml, hash: 'sha256:10bfdebf9af8046548e24ef0eea9d419521f616912b69cc60d397a0ce3c4e8fc'}
+  - {seq: 2, role: markers, filename: assets/KR6i0261_002-T.markers.yaml, hash: 'sha256:1264f8a7aab12046b188111af9c7a9d9fb253dc2c4c618da3894d272c24c47fe'}
+  - {seq: 3, role: markers, filename: assets/KR6i0261_003-T.markers.yaml, hash: 'sha256:79f6200d6a55acb6da2b77f026e26f67b0591b73ae16fd0c3a18986e71c59afb'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0261_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 9677
+  label: '佛說伅真陀羅所問如來三昧
+
+    經卷上'
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0261_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 8045
+  label: '佛說伅真陀羅所問如來三昧
+
+    經卷中'
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0261_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 9833
+  label: '佛說伅真陀羅所問如來三
+
+    昧經卷下'
+  type: juan
+  level: 1
+hash: sha256:9164c6c9dc4630788e3cf526b4fee03d891366beb77418a286ba2a7af5dff778
