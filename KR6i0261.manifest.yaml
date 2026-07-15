@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0261/v1
 canonical_location: https://kanripo.org/bkk/KR6i0261/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說伅真陀羅所問如來三昧經
   identifiers:
@@ -37,14 +37,14 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0261_000.yaml, hash: 'sha256:b4d16ecfe0d0732780d582f88e089a70f9cff4b5a7fef9011b34e0e0a7ae972f'}
-  - {seq: 1, filename: KR6i0261_001.yaml, hash: 'sha256:d05763043f744513aef6e540e0975470c6b49f160dfa8d16a2998435f024b423'}
-  - {seq: 2, filename: KR6i0261_002.yaml, hash: 'sha256:1181a0c52a5383f1d1f57b213334624127ed50c5c0fdb88913ab4425540fa94a'}
-  - {seq: 3, filename: KR6i0261_003.yaml, hash: 'sha256:c6a032d3f565b006d5740939d296edf8851783559c04f90ef5adf51324001745'}
+  - {seq: 1, filename: KR6i0261_001.yaml, hash: 'sha256:dd86aa77b2132efd65edbd32ec007368a88ebac7d48b5c7f8e30dcc4d1bd744c'}
+  - {seq: 2, filename: KR6i0261_002.yaml, hash: 'sha256:94622a3c1351ebea66835b6bbf35e5aabcca7fc600f5e8d177611031cb011f31'}
+  - {seq: 3, filename: KR6i0261_003.yaml, hash: 'sha256:7ca5a2aad90d94c4c98b8b3f6af1fe12659e1f5887e1ac858608c5925b79d141'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0261_000.markers.yaml, hash: 'sha256:925b5df97c282d77010282c337b3101a00cfa74681277cfdc7bbc1dd689b3370'}
-  - {seq: 1, role: markers, filename: assets/KR6i0261_001.markers.yaml, hash: 'sha256:3f98c47c52ef51a9869412423b62b3897ac521f9f31e995b4fe22330c518aea4'}
-  - {seq: 2, role: markers, filename: assets/KR6i0261_002.markers.yaml, hash: 'sha256:79877ce12877105f626253aa96f8d6b68f862082fd6650a65d827de9cab706d7'}
-  - {seq: 3, role: markers, filename: assets/KR6i0261_003.markers.yaml, hash: 'sha256:d0f80296dc955cf23486b91a67f1e8bbc757cd50dbcfbccf240432075bf2820c'}
+  - {seq: 1, role: markers, filename: assets/KR6i0261_001.markers.yaml, hash: 'sha256:e6e3175f29b42327fa5901fe8deef145bcb56dff5f1ddc67c4b04b1006b0a5d2'}
+  - {seq: 2, role: markers, filename: assets/KR6i0261_002.markers.yaml, hash: 'sha256:11dd7abea0da2c6fdef187669d3fa42b4b0dd9d87c1739f6a87d51f1e03f8ee6'}
+  - {seq: 3, role: markers, filename: assets/KR6i0261_003.markers.yaml, hash: 'sha256:e13cd9acb30656f5b2e5f8cf7330db54866801bb3ef48454c725f14db7dbd07d'}
 table_of_contents:
 - ref:
     seq: 1
@@ -82,4 +82,7 @@ table_of_contents:
     昧經卷下'
   type: juan
   level: 1
-hash: sha256:d72e2d5c0d981e01ed7a7758ef46f03bb2a64c4d9aa6b8be79db97865ee81e17
+hash: sha256:b3d67668f5934b90aea1abb8b73aaf1b6e2808cbaaebe87730df5bc76b48c71b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
